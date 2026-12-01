@@ -1,0 +1,9 @@
+# Find and rank openings
+
+Reuse target titles, location, work arrangement, seniority, salary floor, excluded companies and other hard filters from the applicant or brief. Ask only about missing requirements that would materially affect the search. When preferences are flexible or unspecified, state the assumption and proceed. Treat undisclosed salary or eligibility as unknown.
+
+Search with the available web tools or review postings supplied by the applicant. Use title variants and the market's own vocabulary. Prefer the employer's careers page or official application link. Open each promising result to read responsibilities, requirements, deadline and application status. If a board blocks access, look for the same company, role and location on its careers site. List inaccessible or snippet-only hits with links as unread. Ask for pasted text when useful. If the applicant supplies only text, label live status as unverified unless you can check it independently.
+
+Remove duplicates using employer, requisition ID where available, role and location. Check the campaign brief for openings already submitted or prepared. Record expired, closed and disqualified openings with the reason and relevant wording from the source. Put unclear status and unresolved hard requirements in a separate group. Base dates on the posting or employer and state the date checked. Use only URLs found in sources or supplied by the applicant.
+
+For each viable opening, give company, title, location and arrangement, stated pay, status, direct link, and the strongest evidence and gap. When a CV is available, score fit out of 100 using demonstrated skills and experience, role and seniority, and confirmed preferences. Explain the score in plain language. If the applicant also wants tailored materials, prepare the requested number of top verified matches and include the files and any screening questions to review before applying.

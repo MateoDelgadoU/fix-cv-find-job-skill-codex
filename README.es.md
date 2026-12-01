@@ -50,6 +50,24 @@ SCORE   6/10 — ATS compatibility and quantification are dragging the average
   down. Ceiling without a certification you don't have yet: 8/10.
 ```
 
+## Usar la versión para Codex
+
+Este fork incluye la skill nativa
+[`$buscar-laburo`](.agents/skills/buscar-laburo/SKILL.md).
+Codex puede reconocerla al abrir este repositorio. Para usarla en otros
+proyectos, copiá la carpeta `buscar-laburo` a `~/.agents/skills/` y abrí un chat
+nuevo.
+
+Adjuntá tu CV y escribí `$buscar-laburo Auditá mi CV y sugerime roles`.
+También podés pedirle que busque vacantes con tus filtros, adapte tus
+documentos a un aviso o revise respuestas. Los pasos de navegador y correo
+dependen de las herramientas y los accesos de la sesión. Antes de subir
+documentos, enviar postulaciones o publicar cambios en LinkedIn, te muestra
+el destino y el contenido para que lo apruebes.
+
+Skill original de [atarico](https://github.com/atarico/fix-cv-find-job-skill).
+La adaptación conserva la [licencia Apache 2.0](LICENSE).
+
 ## Índice
 
 - [Por qué existe](#por-qué-existe)

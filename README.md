@@ -118,6 +118,23 @@ instruction holds for that run only and is not saved. An opening that clearly
 breaks one of your own filters is discarded with the posting's own words as
 evidence; borderline ones are listed for you to decide.
 
+## Use the Codex edition
+
+This fork ships a native `$buscar-laburo` skill under
+[`.agents/skills/buscar-laburo`](.agents/skills/buscar-laburo/SKILL.md).
+Codex can discover it when opened in this repository. For use in other
+projects, copy that folder into `~/.agents/skills/` and start a new chat.
+
+Attach your CV and write `$buscar-laburo Audit my CV for the roles I can target`,
+or ask it to find vacancies with your role, location, and work preferences.
+It can rank offers, tailor documents, and track replies. Browser and email
+steps depend on the tools and account access available in your Codex session.
+Uploading documents, submitting applications or publishing profile edits
+requires your approval of the destination and content.
+
+Original skill by [atarico](https://github.com/atarico/fix-cv-find-job-skill).
+This adaptation inherits the [Apache 2.0 license](LICENSE).
+
 ## Where it runs
 
 Claude gives the full experience: all six phases, with Claude in Chrome for
